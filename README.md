@@ -70,8 +70,6 @@ eventhub-backend/
 ### Registration
 ![Register Page](screenshots/register.png)
 
-### Event Details
-![Event Details](screenshots/event-details.png)
 
 ### My Bookings
 ![My Bookings](screenshots/my-bookings.png)
