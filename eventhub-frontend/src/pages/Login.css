@@ -1,0 +1,144 @@
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    background: #F4F7F8;
+}
+
+.login-left {
+    flex: 1;
+    background: #101D2B;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px;
+}
+
+.login-brand {
+    font-size: 28px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 65px;
+}
+
+.login-brand span {
+    color: #16A085;
+}
+
+.login-left h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.login-left p {
+    color: #C5D0D9;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.login-feature {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #E1E8ED;
+}
+
+.login-feature div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-feature span {
+    color: #16A085;
+    font-size: 20px;
+}
+
+.login-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 25px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: #FFFFFF;
+    padding: 45px;
+    border-radius: 18px;
+    border: 1px solid #E5E9ED;
+    box-shadow: 0 15px 45px rgba(16, 29, 43, 0.07);
+}
+
+.login-card h2 {
+    color: #101D2B;
+    font-weight: 800;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    color: #718096;
+    margin-bottom: 30px;
+}
+
+.login-card label {
+    color: #202B36;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-card .form-control {
+    padding: 13px 15px;
+    border: 1px solid #DCE3E8;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.login-card .form-control:focus {
+    border-color: #16A085;
+    box-shadow: 0 0 0 3px rgba(22, 160, 133, 0.12);
+}
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background: #16A085;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: #117A65;
+}
+
+.login-message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .login-left {
+        display: none;
+    }
+
+    .login-right {
+        min-height: 100vh;
+    }
+
+    .login-card {
+        padding: 30px 24px;
+    }
+}
