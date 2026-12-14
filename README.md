@@ -79,8 +79,6 @@ eventhub-backend/
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
-### Admin Booking Management
-![Admin Bookings](screenshots/admin-bookings.png)
 
 ## Run Locally
 
